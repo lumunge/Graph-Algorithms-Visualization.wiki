@@ -1,4 +1,4 @@
-#### Introduction to Graphs.
+## Introduction to Graphs.
 We use graphs to represent connections between objects, that is, if we have a set of objects related to each other, then can represent them
 using graphs. Some applications of graph algorithms are on the internet, navigation software such as GPS as google maps, social networks, and packet routing protocols.
 
@@ -62,7 +62,7 @@ limited number of registers.
 3. Checking if a graph is bipartite whereby if it can be colored using two colors it is bipartite, otherwise it is not. 
 4. Mobile radio frequency assignment - When we assign frequencies to cell towers, we want to make sure that they are different for towers that are close to each other. Here we want to answer the question, What are the minimum number of frequencies needed to cover a whole region with the minimum cost.
 
-#### REPRESENTING GRAPHS.
+## Representing graphs.
 How do we represent graphs in algorithms? There are three common ways.
 These are;
 1. *Adjacency List*, Here each node is assigned a list of adjacent nodes. That is, each node x has a list with all nodes adjacent to x. 
@@ -70,7 +70,7 @@ These are;
 3. *Edge List*, Here we just list all edges in the graph. Here are the computational complexities of the three graph
 representations.
 
-### GRAPH TRAVERSAL
+## Traversing a graph.
 We use two well know algorithms to traverse graphs. These are
 *Depth-first search* and *Breadth-first search* algorithm
 
@@ -80,7 +80,7 @@ Here we select a starting node or are given a starting node and explore it fully
 #### Breadth first search algorithm. 
 Given a starting node, we explore the graph in increasing order of the distance from the starting node. This means that each node's distance is the distance from the starting node. We go level by level exploring a level before moving to the next until the whole graph is explored, we can compare it to a forest fire, it burns all things close to it and expands until the whole forest is burned.
 
-### SHORTEST PATH ALGORITHMS.
+## Finding the shortest path.
 Finding the shortest path from a source to the destination node is a problem with many applications. In this type of problem, we want to know the path from the source node to the destination node that gives us the minimum cost. We can solve such a problem using a breadth-first search assuming all edges weigh 1. If edges have different weights we need another algorithm. Common algorithms we use to solve this problem are bellman-ford algorithm Dijkstra's algorithm and Floyd-warshall algorithm
 
 #### Bellman ford algorithm.
